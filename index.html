@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6-Month Roadmap to Crack 30+ LPA</title>
+    <meta name="description" content="A day-wise 180-day roadmap: 438 DSA problems, three production-grade AI projects, six core CS subjects, revision days and mock interviews. Progress saved locally in your browser." />
+    <meta name="theme-color" content="#170c17" />
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('roadmap30.progress.v1');
+          var theme = raw ? (JSON.parse(raw).settings || {}).theme : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme !== 'light');
+          root.classList.toggle('light', theme === 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

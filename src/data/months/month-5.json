@@ -1,0 +1,1170 @@
+{
+ "month": 5,
+ "title": "Multi-agent PR reviewer begins · Graphs, heaps, LLD, HLD",
+ "subtitle": "Days 121-150 · Weeks 17-21",
+ "theme": "Project 3 begins as a GitHub App; graphs, BST and heaps; LLD finishes, HLD starts; mock interviews begin.",
+ "dayStart": 121,
+ "dayEnd": 150,
+ "goals": [
+  "Start Project 3: a GitHub App that verifies webhooks, fetches real PR diffs, maps valid comment anchors and posts nothing without grounding.",
+  "Solve the Binary Trees, BST, Heaps and Graphs block: 77 problems (72 new + 5 revisits) plus 4 theory lessons.",
+  "Finish Low-Level Design: Strategy, Factory, Observer, Decorator, Singleton, Builder, Adapter & Facade, UML, the parking lot, logger, Splitwise, rate limiter, elevator, chess, BookMyShow, ATM, LRU cache and concurrency.",
+  "Unlock High-Level Design: the HLD framework, capacity estimation, and load balancing with stateless services.",
+  "Sit 4 timed mocks on revision days — alternating timed DSA, an LLD design round and a Project 3 deep-dive — and log the score and next drill."
+ ],
+ "days": [
+  {
+   "day": 121,
+   "week": 18,
+   "month": 5,
+   "kind": "study",
+   "title": "Building trees",
+   "focus": "Construct a BT from Preorder and Inorder · Construct a BT from Postorder and Inorder · Serialize and De-serialize BT",
+   "dsa": {
+    "problemIds": [
+     "dsa-0303",
+     "dsa-0304",
+     "dsa-0305"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-01"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 122,
+   "week": 18,
+   "month": 5,
+   "kind": "study",
+   "title": "O(1)-space traversals → BST fundamentals",
+   "focus": "Morris Inorder Traversal · Morris Preorder Traversal · Search in BST",
+   "dsa": {
+    "problemIds": [
+     "dsa-0308"
+    ],
+    "revisitIds": [
+     "dsa-0306",
+     "dsa-0307"
+    ],
+    "theoryIds": [
+     "theory-036"
+    ],
+    "weight": 3.6
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-02"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 123,
+   "week": 18,
+   "month": 5,
+   "kind": "study",
+   "title": "BST fundamentals → BST patterns",
+   "focus": "Floor and Ceil in a BST · Minimum and Maximum in BST · Insert a given node in BST",
+   "dsa": {
+    "problemIds": [
+     "dsa-0309",
+     "dsa-0310",
+     "dsa-0311"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-03"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 124,
+   "week": 18,
+   "month": 5,
+   "kind": "study",
+   "title": "BST patterns",
+   "focus": "Delete a node in BST · Kth Smallest and Largest element in BST · Check if a tree is a BST or not",
+   "dsa": {
+    "problemIds": [
+     "dsa-0312",
+     "dsa-0313",
+     "dsa-0314"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-04"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 125,
+   "week": 18,
+   "month": 5,
+   "kind": "study",
+   "title": "BST patterns",
+   "focus": "LCA in BST · Construct a BST from a preorder traversal · Inorder successor and predecessor in BST",
+   "dsa": {
+    "problemIds": [
+     "dsa-0315",
+     "dsa-0316",
+     "dsa-0317"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-05"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 126,
+   "week": 18,
+   "month": 5,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 120-125 · re-solve starred problems · clear backlog before Day 127 · Mock 1 · Timed DSA (30 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0300",
+     "dsa-0301",
+     "dsa-0302",
+     "dsa-0303",
+     "dsa-0304",
+     "dsa-0305",
+     "dsa-0308",
+     "dsa-0309",
+     "dsa-0310",
+     "dsa-0311",
+     "dsa-0312",
+     "dsa-0313",
+     "dsa-0314",
+     "dsa-0315",
+     "dsa-0316",
+     "dsa-0317"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 120-125 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 1 · Timed DSA (30 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-126",
+    "type": "dsa",
+    "title": "Mock 1 · Timed DSA",
+    "minutes": 30
+   },
+   "hours": {
+    "dsa": 2.5,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.5,
+    "total": 4
+   }
+  },
+  {
+   "day": 127,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "BST — hard",
+   "focus": "BST iterator · Two sum in BST · Correct BST with two nodes swapped",
+   "dsa": {
+    "problemIds": [
+     "dsa-0318",
+     "dsa-0319",
+     "dsa-0320"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-06"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 128,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "BST — hard → Heap internals",
+   "focus": "Largest BST in Binary Tree · Heapify Algorithm · Build heap from a given Array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0321",
+     "dsa-0322",
+     "dsa-0323"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-037"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-07"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 129,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap internals",
+   "focus": "Implement Min Heap · Implement Max Heap · Check if an array represents a min heap",
+   "dsa": {
+    "problemIds": [
+     "dsa-0324",
+     "dsa-0325",
+     "dsa-0326"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-08"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 130,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap internals",
+   "focus": "Convert Min Heap to Max Heap · Heap Sort · K-th Largest element in an array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0327",
+     "dsa-0328",
+     "dsa-0329"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-09"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 131,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap patterns",
+   "focus": "Kth largest element in a stream of running integers · Sort a K-Sorted Array · Merge K sorted Lists",
+   "dsa": {
+    "problemIds": [
+     "dsa-0330",
+     "dsa-0331"
+    ],
+    "revisitIds": [
+     "dsa-0332"
+    ],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-10"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 132,
+   "week": 19,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap patterns",
+   "focus": "Replace Elements by Their Rank · Task Scheduler · Hand of Straights",
+   "dsa": {
+    "problemIds": [
+     "dsa-0333",
+     "dsa-0334",
+     "dsa-0335"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-11"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 133,
+   "week": 19,
+   "month": 5,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 127-132 · re-solve starred problems · clear backlog before Day 134 · Mock 2 · LLD design (30 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0318",
+     "dsa-0319",
+     "dsa-0320",
+     "dsa-0321",
+     "dsa-0322",
+     "dsa-0323",
+     "dsa-0324",
+     "dsa-0325",
+     "dsa-0326",
+     "dsa-0327",
+     "dsa-0328",
+     "dsa-0329",
+     "dsa-0330",
+     "dsa-0331",
+     "dsa-0333",
+     "dsa-0334",
+     "dsa-0335"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 127-132 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 2 · LLD design (30 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-133",
+    "type": "design",
+    "title": "Mock 2 · LLD design",
+    "minutes": 30
+   },
+   "hours": {
+    "dsa": 2.5,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.5,
+    "total": 4
+   }
+  },
+  {
+   "day": 134,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap patterns",
+   "focus": "Design Twitter · Minimum Cost to Connect Sticks · Maximum Sum Combination",
+   "dsa": {
+    "problemIds": [
+     "dsa-0336",
+     "dsa-0337",
+     "dsa-0338"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-12"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 135,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Heap patterns → Graph basics & traversals",
+   "focus": "Find Median from Data Stream · Top K Frequent Elements · Traversal Techniques",
+   "dsa": {
+    "problemIds": [
+     "dsa-0339",
+     "dsa-0340",
+     "dsa-0341"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-038"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-13"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 136,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Graph basics & traversals → Traversal problems",
+   "focus": "Connected Components · Number of provinces · Number of islands",
+   "dsa": {
+    "problemIds": [
+     "dsa-0342",
+     "dsa-0343",
+     "dsa-0344"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-14"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 137,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Traversal problems",
+   "focus": "Flood fill algorithm · Number of enclaves · Rotten Oranges",
+   "dsa": {
+    "problemIds": [
+     "dsa-0345",
+     "dsa-0346",
+     "dsa-0347"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-15"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 138,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Traversal problems",
+   "focus": "Distance of nearest cell having one · Surrounded Regions · Number of distinct islands",
+   "dsa": {
+    "problemIds": [
+     "dsa-0348",
+     "dsa-0349",
+     "dsa-0350"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-16"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-14"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 139,
+   "week": 20,
+   "month": 5,
+   "kind": "study",
+   "title": "Cycles & topological sort",
+   "focus": "Detect a cycle in an undirected graph · Bipartite graph · Topological sort or Kahn's algorithm",
+   "dsa": {
+    "problemIds": [
+     "dsa-0351",
+     "dsa-0352",
+     "dsa-0353"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-17"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-14"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 140,
+   "week": 20,
+   "month": 5,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 134-139 · re-solve starred problems · clear backlog before Day 141 · Mock 3 · Project 3 deep-dive (30 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0336",
+     "dsa-0337",
+     "dsa-0338",
+     "dsa-0339",
+     "dsa-0340",
+     "dsa-0341",
+     "dsa-0342",
+     "dsa-0343",
+     "dsa-0344",
+     "dsa-0345",
+     "dsa-0346",
+     "dsa-0347",
+     "dsa-0348",
+     "dsa-0349",
+     "dsa-0350",
+     "dsa-0351",
+     "dsa-0352",
+     "dsa-0353"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 134-139 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 3 · Project 3 deep-dive (30 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-140",
+    "type": "project",
+    "title": "Mock 3 · Project 3 deep-dive",
+    "minutes": 30
+   },
+   "hours": {
+    "dsa": 2.5,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.5,
+    "total": 4
+   }
+  },
+  {
+   "day": 141,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Cycles & topological sort → Graph patterns — medium",
+   "focus": "Detect a cycle in a directed graph · Find eventual safe states · Course Schedule I",
+   "dsa": {
+    "problemIds": [
+     "dsa-0355"
+    ],
+    "revisitIds": [
+     "dsa-0354",
+     "dsa-0356"
+    ],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-18"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-15"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 142,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Graph patterns — medium",
+   "focus": "Course Schedule II · Alien Dictionary",
+   "dsa": {
+    "problemIds": [
+     "dsa-0357",
+     "dsa-0358"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-19"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-15"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 143,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Graph patterns — medium",
+   "focus": "Shortest path in DAG · Shortest path in undirected graph with unit weights · Word ladder I",
+   "dsa": {
+    "problemIds": [
+     "dsa-0359",
+     "dsa-0360",
+     "dsa-0361"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-20"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-16"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 144,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Graph patterns — medium → Shortest paths",
+   "focus": "Word ladder II · Dijkstra's algorithm · Print Shortest Path",
+   "dsa": {
+    "problemIds": [
+     "dsa-0362",
+     "dsa-0363",
+     "dsa-0364"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-21"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-17"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 145,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Shortest paths",
+   "focus": "Shortest Distance in a Binary Maze · Path with minimum effort · Cheapest flight within K stops",
+   "dsa": {
+    "problemIds": [
+     "dsa-0365",
+     "dsa-0366",
+     "dsa-0367"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-22"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-18"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 146,
+   "week": 21,
+   "month": 5,
+   "kind": "study",
+   "title": "Shortest paths",
+   "focus": "Minimum multiplications to reach end · Number of ways to arrive at destination · Bellman ford algorithm",
+   "dsa": {
+    "problemIds": [
+     "dsa-0368",
+     "dsa-0369",
+     "dsa-0370"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-23"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-19"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 147,
+   "week": 21,
+   "month": 5,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 141-146 · re-solve starred problems · clear backlog before Day 148 · Mock 4 · Timed DSA (30 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0355",
+     "dsa-0357",
+     "dsa-0358",
+     "dsa-0359",
+     "dsa-0360",
+     "dsa-0361",
+     "dsa-0362",
+     "dsa-0363",
+     "dsa-0364",
+     "dsa-0365",
+     "dsa-0366",
+     "dsa-0367",
+     "dsa-0368",
+     "dsa-0369",
+     "dsa-0370"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 141-146 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 4 · Timed DSA (30 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-147",
+    "type": "dsa",
+    "title": "Mock 4 · Timed DSA",
+    "minutes": 30
+   },
+   "hours": {
+    "dsa": 2.5,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.5,
+    "total": 4
+   }
+  },
+  {
+   "day": 148,
+   "week": 22,
+   "month": 5,
+   "kind": "study",
+   "title": "Shortest paths",
+   "focus": "Floyd warshall algorithm · Find the city with the smallest number of neighbors · Network Delay Time",
+   "dsa": {
+    "problemIds": [
+     "dsa-0371",
+     "dsa-0372",
+     "dsa-0373"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-24"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 149,
+   "week": 22,
+   "month": 5,
+   "kind": "study",
+   "title": "Shortest paths → Minimum spanning tree & DSU",
+   "focus": "Swim in Rising Water · Disjoint Set · Find the MST weight",
+   "dsa": {
+    "problemIds": [
+     "dsa-0374",
+     "dsa-0375",
+     "dsa-0376"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-039"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-25"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 150,
+   "week": 22,
+   "month": 5,
+   "kind": "study",
+   "title": "Graph patterns — hard",
+   "focus": "Number of operations to make network connected · Accounts merge · Number of islands II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0377",
+     "dsa-0378",
+     "dsa-0379"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-26"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  }
+ ]
+}

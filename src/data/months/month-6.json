@@ -1,0 +1,1107 @@
+{
+ "month": 6,
+ "title": "DP, Project 3 ships & final mock",
+ "subtitle": "Days 151-180 · Weeks 22-26",
+ "theme": "Project 3 is evaluated, deployed and shipped; the full dynamic programming block, tries, advanced strings and number theory; HLD finishes on Day 165; 4 timed mocks and the final full mock on Day 180.",
+ "dayStart": 151,
+ "dayEnd": 180,
+ "goals": [
+  "Ship Project 3: the PR reviewer is evaluated on the frozen corpus, deployed on real repositories, and its case study, README, demo and resume bullet quote only measured numbers.",
+  "Solve the last 74 problems (73 new + 1 revisit): the Graphs tail (5), the full Dynamic Programming block (52), Tries (6), advanced string algorithms (8) and the Sieve/number-theory finish (3).",
+  "Finish High-Level Design: APIs, rate limiting, caching, CDNs, SQL at scale, NoSQL, messaging, consistency and reliability, then four classic designs — URL shortener, news feed, chat and video streaming.",
+  "Sit 4 timed mocks — HLD design, timed DSA, Project 3 deep-dive and a second HLD design — and the final full mock on Day 180: 2 DSA problems + 1 system design + 1 project deep-dive.",
+  "Move into interview mode: re-solve starred problems on revision days, clear the backlog and rehearse every project trade-off and resume number aloud."
+ ],
+ "days": [
+  {
+   "day": 151,
+   "week": 22,
+   "month": 6,
+   "kind": "study",
+   "title": "Graph patterns — hard",
+   "focus": "Making a large island · Most stones removed with same row or column",
+   "dsa": {
+    "problemIds": [
+     "dsa-0380",
+     "dsa-0381"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-27"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 152,
+   "week": 22,
+   "month": 6,
+   "kind": "study",
+   "title": "Advanced graph algorithms",
+   "focus": "Kosaraju's algorithm · Bridges in graph · Articulation point in graph",
+   "dsa": {
+    "problemIds": [
+     "dsa-0382",
+     "dsa-0383",
+     "dsa-0384"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-040"
+    ],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-28"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 153,
+   "week": 22,
+   "month": 6,
+   "kind": "study",
+   "title": "1D DP",
+   "focus": "Climbing stairs · Frog Jump · Frog jump with K distances",
+   "dsa": {
+    "problemIds": [
+     "dsa-0385",
+     "dsa-0386",
+     "dsa-0387"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-29"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 154,
+   "week": 22,
+   "month": 6,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 148-153 · re-solve starred problems · clear backlog before Day 155 · Mock 5 · HLD design (45 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0371",
+     "dsa-0372",
+     "dsa-0373",
+     "dsa-0374",
+     "dsa-0375",
+     "dsa-0376",
+     "dsa-0377",
+     "dsa-0378",
+     "dsa-0379",
+     "dsa-0380",
+     "dsa-0381",
+     "dsa-0382",
+     "dsa-0383",
+     "dsa-0384",
+     "dsa-0385",
+     "dsa-0386",
+     "dsa-0387"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 148-153 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 5 · HLD design (45 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-154",
+    "type": "design",
+    "title": "Mock 5 · HLD design",
+    "minutes": 45
+   },
+   "hours": {
+    "dsa": 2.25,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.75,
+    "total": 4
+   }
+  },
+  {
+   "day": 155,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "1D DP → 2D DP",
+   "focus": "Maximum sum of non adjacent elements · House robber · Ninja's training",
+   "dsa": {
+    "problemIds": [
+     "dsa-0388",
+     "dsa-0389",
+     "dsa-0390"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-30"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 156,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "Grid paths",
+   "focus": "Grid unique paths · Unique paths II · Minimum Falling Path Sum",
+   "dsa": {
+    "problemIds": [
+     "dsa-0391",
+     "dsa-0392",
+     "dsa-0393"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-31"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 157,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "Grid paths",
+   "focus": "Triangle · Cherry pickup II · Count Square Submatrices with All Ones",
+   "dsa": {
+    "problemIds": [
+     "dsa-0394",
+     "dsa-0395",
+     "dsa-0396"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-32"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 158,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "Stock trading DP",
+   "focus": "Best time to buy and sell stock · Best time to buy and sell stock II · Best time to buy and sell stock III",
+   "dsa": {
+    "problemIds": [
+     "dsa-0397",
+     "dsa-0398",
+     "dsa-0399"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-33"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 159,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "Stock trading DP",
+   "focus": "Best time to buy and sell stock IV · Best time to buy and sell stock with transaction fees · Best Time to Buy and Sell Stock with Cooldown",
+   "dsa": {
+    "problemIds": [
+     "dsa-0400",
+     "dsa-0401",
+     "dsa-0402"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-34"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 160,
+   "week": 23,
+   "month": 6,
+   "kind": "study",
+   "title": "Subsequence DP",
+   "focus": "Subset sum equals to target · Partition equal subset sum · Partition a set into two subsets with minimum absolute sum difference",
+   "dsa": {
+    "problemIds": [
+     "dsa-0403",
+     "dsa-0404",
+     "dsa-0405"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-35"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 161,
+   "week": 23,
+   "month": 6,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 155-160 · re-solve starred problems · clear backlog before Day 162 · Mock 6 · Timed DSA (45 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0388",
+     "dsa-0389",
+     "dsa-0390",
+     "dsa-0391",
+     "dsa-0392",
+     "dsa-0393",
+     "dsa-0394",
+     "dsa-0395",
+     "dsa-0396",
+     "dsa-0397",
+     "dsa-0398",
+     "dsa-0399",
+     "dsa-0400",
+     "dsa-0401",
+     "dsa-0402",
+     "dsa-0403",
+     "dsa-0404",
+     "dsa-0405"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 155-160 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 6 · Timed DSA (45 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-161",
+    "type": "dsa",
+    "title": "Mock 6 · Timed DSA",
+    "minutes": 45
+   },
+   "hours": {
+    "dsa": 2.25,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.75,
+    "total": 4
+   }
+  },
+  {
+   "day": 162,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "Subsequence DP",
+   "focus": "Count subsets with sum K · Count partitions with given difference · 0 and 1 Knapsack",
+   "dsa": {
+    "problemIds": [
+     "dsa-0406",
+     "dsa-0407",
+     "dsa-0408"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-36"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 163,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "Subsequence DP",
+   "focus": "Minimum coins · Target sum · Coin change II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0409",
+     "dsa-0410",
+     "dsa-0411"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-37"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-14"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 164,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "Subsequence DP → Longest increasing subsequence",
+   "focus": "Unbounded knapsack · Rod cutting problem · Longest Increasing Subsequence",
+   "dsa": {
+    "problemIds": [
+     "dsa-0412",
+     "dsa-0413",
+     "dsa-0414"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-38"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-15"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 165,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "Longest increasing subsequence",
+   "focus": "Print Longest Increasing Subsequence · Largest Divisible Subset · Longest String Chain",
+   "dsa": {
+    "problemIds": [
+     "dsa-0415",
+     "dsa-0416",
+     "dsa-0417"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-39"
+    ]
+   },
+   "subject": {
+    "subjectId": "hld",
+    "topicIds": [
+     "hld-16"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 166,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "Longest increasing subsequence → String DP",
+   "focus": "Longest Bitonic Subsequence · Number of Longest Increasing Subsequences · Longest common subsequence",
+   "dsa": {
+    "problemIds": [
+     "dsa-0418",
+     "dsa-0419",
+     "dsa-0420"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-40"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 167,
+   "week": 24,
+   "month": 6,
+   "kind": "study",
+   "title": "String DP",
+   "focus": "Longest common substring · Longest palindromic subsequence · Minimum insertions to make string palindrome",
+   "dsa": {
+    "problemIds": [
+     "dsa-0421",
+     "dsa-0422",
+     "dsa-0423"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-41"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 168,
+   "week": 24,
+   "month": 6,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 162-167 · re-solve starred problems · clear backlog before Day 169 · Mock 7 · Project 3 deep-dive (45 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0406",
+     "dsa-0407",
+     "dsa-0408",
+     "dsa-0409",
+     "dsa-0410",
+     "dsa-0411",
+     "dsa-0412",
+     "dsa-0413",
+     "dsa-0414",
+     "dsa-0415",
+     "dsa-0416",
+     "dsa-0417",
+     "dsa-0418",
+     "dsa-0419",
+     "dsa-0420",
+     "dsa-0421",
+     "dsa-0422",
+     "dsa-0423"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 162-167 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 7 · Project 3 deep-dive (45 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-168",
+    "type": "project",
+    "title": "Mock 7 · Project 3 deep-dive",
+    "minutes": 45
+   },
+   "hours": {
+    "dsa": 2.25,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.75,
+    "total": 4
+   }
+  },
+  {
+   "day": 169,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "String DP",
+   "focus": "Minimum insertions or deletions to convert string A to B · Shortest common supersequence · Distinct subsequences",
+   "dsa": {
+    "problemIds": [
+     "dsa-0424",
+     "dsa-0425",
+     "dsa-0426"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-42"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 170,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "String DP",
+   "focus": "Edit distance · Wildcard matching · Word Break",
+   "dsa": {
+    "problemIds": [
+     "dsa-0427",
+     "dsa-0428",
+     "dsa-0429"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-43"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 171,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "String DP → Interval & partition DP",
+   "focus": "Count Palindromic Subsequences · Matrix chain multiplication · Burst balloons",
+   "dsa": {
+    "problemIds": [
+     "dsa-0430",
+     "dsa-0431",
+     "dsa-0432"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-44"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 172,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "Interval & partition DP",
+   "focus": "Palindrome partitioning II · Partition Array for Maximum Sum · Minimum cost to cut the stick",
+   "dsa": {
+    "problemIds": [
+     "dsa-0433",
+     "dsa-0434",
+     "dsa-0435"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-45"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 173,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "Interval & partition DP → Trie internals",
+   "focus": "Different Ways to Evaluate a Boolean Expression · Trie Implementation and Operations · Trie Implementation and Advanced Operations",
+   "dsa": {
+    "problemIds": [
+     "dsa-0436",
+     "dsa-0437",
+     "dsa-0438"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-041"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-46"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 174,
+   "week": 25,
+   "month": 6,
+   "kind": "study",
+   "title": "Trie patterns",
+   "focus": "Longest Word with All Prefixes · Number of distinct substrings in a string · Maximum XOR of two numbers in an array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0439",
+     "dsa-0440",
+     "dsa-0441"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [
+     "p3-47"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 175,
+   "week": 25,
+   "month": 6,
+   "kind": "revision",
+   "title": "Revision, backlog & mock",
+   "focus": "Revise Days 169-174 · re-solve starred problems · clear backlog before Day 176 · Mock 8 · HLD design (45 min)",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0424",
+     "dsa-0425",
+     "dsa-0426",
+     "dsa-0427",
+     "dsa-0428",
+     "dsa-0429",
+     "dsa-0430",
+     "dsa-0431",
+     "dsa-0432",
+     "dsa-0433",
+     "dsa-0434",
+     "dsa-0435",
+     "dsa-0436",
+     "dsa-0437",
+     "dsa-0438",
+     "dsa-0439",
+     "dsa-0440",
+     "dsa-0441"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 169-174 without notes, re-explain the rest aloud, then clear any backlog. Then sit Mock 8 · HLD design (45 min) under a timer and log your score and next drill.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-175",
+    "type": "design",
+    "title": "Mock 8 · HLD design",
+    "minutes": 45
+   },
+   "hours": {
+    "dsa": 2.25,
+    "project": 1,
+    "subject": 0,
+    "mock": 0.75,
+    "total": 4
+   }
+  },
+  {
+   "day": 176,
+   "week": 26,
+   "month": 6,
+   "kind": "study",
+   "title": "Trie patterns → String algorithms — medium",
+   "focus": "Maximum Xor with an element from an array · Reverse every word in a string · Minimum number of bracket reversals to make an expression balanced",
+   "dsa": {
+    "problemIds": [
+     "dsa-0442",
+     "dsa-0443",
+     "dsa-0444"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 177,
+   "week": 26,
+   "month": 6,
+   "kind": "study",
+   "title": "String algorithms — medium → Advanced string problems",
+   "focus": "Count and say · Rabin Karp Algorithm · Z function",
+   "dsa": {
+    "problemIds": [
+     "dsa-0445",
+     "dsa-0446",
+     "dsa-0447"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-042"
+    ],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 178,
+   "week": 26,
+   "month": 6,
+   "kind": "study",
+   "title": "Advanced string problems",
+   "focus": "KMP Algorithm or LPS array · Shortest Palindrome · Longest happy prefix",
+   "dsa": {
+    "problemIds": [
+     "dsa-0448",
+     "dsa-0449",
+     "dsa-0450"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 179,
+   "week": 26,
+   "month": 6,
+   "kind": "study",
+   "title": "Sieve & prime counting",
+   "focus": "Print all primes till N · Prime factorisation of a Number · Count primes in range L to R",
+   "dsa": {
+    "problemIds": [
+     "dsa-0451",
+     "dsa-0452"
+    ],
+    "revisitIds": [
+     "dsa-0453"
+    ],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 180,
+   "week": 26,
+   "month": 6,
+   "kind": "final",
+   "title": "Final mock & review",
+   "focus": "Full interview simulation (Final mock · Full interview loop, 150 min) · revisit every starred problem · finalise resume bullets with measured numbers",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0439",
+     "dsa-0440",
+     "dsa-0441",
+     "dsa-0442",
+     "dsa-0443",
+     "dsa-0444",
+     "dsa-0445",
+     "dsa-0446",
+     "dsa-0447",
+     "dsa-0448",
+     "dsa-0449",
+     "dsa-0450",
+     "dsa-0451",
+     "dsa-0452"
+    ],
+    "revisionRule": "Timed full mock (150 min): 2 DSA problems + 1 system design + 1 project deep-dive. Then review every mistake.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "pr-reviewer",
+    "taskIds": [],
+    "buffer": true
+   },
+   "mock": {
+    "id": "mock-180",
+    "type": "full",
+    "title": "Final mock · Full interview loop",
+    "minutes": 150
+   },
+   "hours": {
+    "dsa": 1.5,
+    "project": 0.5,
+    "subject": 0,
+    "mock": 2.5,
+    "total": 4.5
+   }
+  }
+ ]
+}

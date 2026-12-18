@@ -1,0 +1,1129 @@
+{
+ "month": 2,
+ "title": "RAG support assistant ships · OS & DBMS",
+ "subtitle": "Days 31-60 · Weeks 5-8",
+ "theme": "Project 1 is evaluated, deployed and put in front of real users; OS finishes and DBMS & SQL runs.",
+ "dayStart": 31,
+ "dayEnd": 60,
+ "goals": [
+  "Ship Project 1 with measured evaluation, production hardening, a live deployment and 5+ real user feedbacks.",
+  "Be able to walk through the RAG support assistant end to end: ingestion, retrieval, generation, evaluation numbers and trade-offs.",
+  "Finish OS: memory allocation and fragmentation, paging and the TLB, virtual memory and page replacement, thrashing, file systems and disk scheduling.",
+  "Learn DBMS foundations: ER modelling, keys and constraints, normalization to BCNF, transactions, ACID and concurrency control.",
+  "Index like an engineer: B+ trees, clustered vs non-clustered indexes, and how to read a query execution plan."
+ ],
+ "days": [
+  {
+   "day": 31,
+   "week": 5,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — medium",
+   "focus": "Majority Element-I · Leaders in an Array · Rearrange array elements by sign",
+   "dsa": {
+    "problemIds": [
+     "dsa-0079",
+     "dsa-0080",
+     "dsa-0081"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-18"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 32,
+   "week": 5,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — medium",
+   "focus": "Print the matrix in spiral manner · Pascal's Triangle I · Pascal's Triangle II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0082",
+     "dsa-0083",
+     "dsa-0084"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-19"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 33,
+   "week": 5,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — medium",
+   "focus": "Pascal's Triangle III · Rotate matrix by 90 degrees · Set Matrix Zeroes",
+   "dsa": {
+    "problemIds": [
+     "dsa-0085",
+     "dsa-0086",
+     "dsa-0087"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-20"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 34,
+   "week": 5,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — medium",
+   "focus": "Two Sum · 3 Sum · 4 Sum",
+   "dsa": {
+    "problemIds": [
+     "dsa-0088",
+     "dsa-0089",
+     "dsa-0090"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-21"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 35,
+   "week": 5,
+   "month": 2,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 29-34 · re-solve starred problems · clear backlog before Day 36",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0074",
+     "dsa-0075",
+     "dsa-0076",
+     "dsa-0077",
+     "dsa-0078",
+     "dsa-0079",
+     "dsa-0080",
+     "dsa-0081",
+     "dsa-0082",
+     "dsa-0083",
+     "dsa-0084",
+     "dsa-0085",
+     "dsa-0086",
+     "dsa-0087",
+     "dsa-0088",
+     "dsa-0089",
+     "dsa-0090"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 29-34 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 36,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — medium",
+   "focus": "Sort an array of 0's 1's and 2's · Kadane's Algorithm · Next Permutation",
+   "dsa": {
+    "problemIds": [
+     "dsa-0091",
+     "dsa-0092",
+     "dsa-0093"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-22"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 37,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — hard",
+   "focus": "Majority Element-II · Find the repeating and missing number · Count Inversions",
+   "dsa": {
+    "problemIds": [
+     "dsa-0094",
+     "dsa-0095",
+     "dsa-0096"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-23"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 38,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Array patterns — hard",
+   "focus": "Reverse Pairs · Maximum Product Subarray in an Array · Merge two sorted arrays without extra space",
+   "dsa": {
+    "problemIds": [
+     "dsa-0097",
+     "dsa-0098",
+     "dsa-0099"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-024"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-24"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 39,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Hashing patterns",
+   "focus": "Longest Consecutive Sequence in an Array · Longest subarray with sum K · Largest Subarray with Sum 0",
+   "dsa": {
+    "problemIds": [
+     "dsa-0100",
+     "dsa-0101"
+    ],
+    "revisitIds": [
+     "dsa-0102"
+    ],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-25"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 40,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Hashing patterns → Bounds & first steps",
+   "focus": "Count subarrays with given sum · Count subarrays with given xor K · Search X in sorted array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0103",
+     "dsa-0104",
+     "dsa-0105"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-26"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 41,
+   "week": 6,
+   "month": 2,
+   "kind": "study",
+   "title": "Bounds & first steps → Searching rotated & sorted arrays",
+   "focus": "Lower Bound · Upper Bound · Search insert position",
+   "dsa": {
+    "problemIds": [
+     "dsa-0106",
+     "dsa-0107",
+     "dsa-0108"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-27"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 42,
+   "week": 6,
+   "month": 2,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 36-41 · re-solve starred problems · clear backlog before Day 43",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0091",
+     "dsa-0092",
+     "dsa-0093",
+     "dsa-0094",
+     "dsa-0095",
+     "dsa-0096",
+     "dsa-0097",
+     "dsa-0098",
+     "dsa-0099",
+     "dsa-0100",
+     "dsa-0101",
+     "dsa-0103",
+     "dsa-0104",
+     "dsa-0105",
+     "dsa-0106",
+     "dsa-0107",
+     "dsa-0108"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 36-41 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 43,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Searching rotated & sorted arrays",
+   "focus": "Floor and Ceil in Sorted Array · First and last occurrence · Search in rotated sorted array-I",
+   "dsa": {
+    "problemIds": [
+     "dsa-0109",
+     "dsa-0110",
+     "dsa-0111"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-28"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 44,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Searching rotated & sorted arrays",
+   "focus": "Search in rotated sorted array-II · Find minimum in Rotated Sorted Array · Find out how many times the array is rotated",
+   "dsa": {
+    "problemIds": [
+     "dsa-0112",
+     "dsa-0113",
+     "dsa-0114"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-29"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-01"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 45,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Searching rotated & sorted arrays → Binary search on answers",
+   "focus": "Single element in sorted array · Count Occurrences in a Sorted Array · Find square root of a number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0115",
+     "dsa-0116",
+     "dsa-0117"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-30"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 46,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search on answers",
+   "focus": "Find Nth root of a number · Find the smallest divisor · Koko eating bananas",
+   "dsa": {
+    "problemIds": [
+     "dsa-0118",
+     "dsa-0119",
+     "dsa-0120"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-31"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 47,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search on answers",
+   "focus": "Minimum days to make M bouquets · Capacity to Ship Packages Within D Days",
+   "dsa": {
+    "problemIds": [
+     "dsa-0121",
+     "dsa-0122"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-32"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 48,
+   "week": 7,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search on answers",
+   "focus": "Kth Missing Positive Number · Painter's Partition",
+   "dsa": {
+    "problemIds": [
+     "dsa-0123",
+     "dsa-0124"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-33"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 49,
+   "week": 7,
+   "month": 2,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 43-48 · re-solve starred problems · clear backlog before Day 50",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0109",
+     "dsa-0110",
+     "dsa-0111",
+     "dsa-0112",
+     "dsa-0113",
+     "dsa-0114",
+     "dsa-0115",
+     "dsa-0116",
+     "dsa-0117",
+     "dsa-0118",
+     "dsa-0119",
+     "dsa-0120",
+     "dsa-0121",
+     "dsa-0122",
+     "dsa-0123",
+     "dsa-0124"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 43-48 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 50,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search patterns",
+   "focus": "Aggressive Cows · Book Allocation Problem",
+   "dsa": {
+    "problemIds": [
+     "dsa-0125"
+    ],
+    "revisitIds": [
+     "dsa-0126"
+    ],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-34"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 51,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search patterns",
+   "focus": "Find peak element · Median of 2 sorted arrays · Kth element of 2 sorted arrays",
+   "dsa": {
+    "problemIds": [
+     "dsa-0127",
+     "dsa-0128",
+     "dsa-0129"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-35"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 52,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search patterns → Binary search in matrices",
+   "focus": "Minimize Max Distance to Gas Station · Split array - largest sum · Find row with maximum 1's",
+   "dsa": {
+    "problemIds": [
+     "dsa-0130",
+     "dsa-0132"
+    ],
+    "revisitIds": [
+     "dsa-0131"
+    ],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-36"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 53,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search in matrices",
+   "focus": "Search in a 2D Matrix · Search in 2D matrix - II · Find Peak Element - II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0133",
+     "dsa-0134",
+     "dsa-0135"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-37"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 54,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "Binary search in matrices → Parentheses & nesting",
+   "focus": "Matrix Median · Remove Outermost Parentheses · Maximum Nesting Depth of the Parentheses",
+   "dsa": {
+    "problemIds": [
+     "dsa-0136",
+     "dsa-0137",
+     "dsa-0138"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-38"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 55,
+   "week": 8,
+   "month": 2,
+   "kind": "study",
+   "title": "String conversions → Substring problems",
+   "focus": "Roman to Integer · String to Integer (atoi) · Count Number of Substrings",
+   "dsa": {
+    "problemIds": [
+     "dsa-0139",
+     "dsa-0140",
+     "dsa-0141"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-39"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 56,
+   "week": 8,
+   "month": 2,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 50-55 · re-solve starred problems · clear backlog before Day 57",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0125",
+     "dsa-0127",
+     "dsa-0128",
+     "dsa-0129",
+     "dsa-0130",
+     "dsa-0132",
+     "dsa-0133",
+     "dsa-0134",
+     "dsa-0135",
+     "dsa-0136",
+     "dsa-0137",
+     "dsa-0138",
+     "dsa-0139",
+     "dsa-0140",
+     "dsa-0141"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 50-55 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 57,
+   "week": 9,
+   "month": 2,
+   "kind": "study",
+   "title": "Substring problems → Recursive implementation",
+   "focus": "Longest Palindromic Substring · Sum of Beauty of All Substrings · Pow(x,n)",
+   "dsa": {
+    "problemIds": [
+     "dsa-0142",
+     "dsa-0143",
+     "dsa-0144"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-40"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 58,
+   "week": 9,
+   "month": 2,
+   "kind": "study",
+   "title": "Recursive implementation",
+   "focus": "Generate Parentheses · Power Set · Count Good Numbers",
+   "dsa": {
+    "problemIds": [
+     "dsa-0145",
+     "dsa-0146",
+     "dsa-0147"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-41"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 59,
+   "week": 9,
+   "month": 2,
+   "kind": "study",
+   "title": "Recursive implementation → Subsequences",
+   "focus": "Reverse a Stack · Check if there exists a subsequence with sum K · Count all subsequences with sum K",
+   "dsa": {
+    "problemIds": [
+     "dsa-0148",
+     "dsa-0149",
+     "dsa-0150"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-025"
+    ],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-42"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 60,
+   "week": 9,
+   "month": 2,
+   "kind": "study",
+   "title": "Subsequences → Recursion patterns — medium",
+   "focus": "Generate Binary Strings Without Consecutive 1s · Combination Sum · Combination Sum II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0151",
+     "dsa-0152",
+     "dsa-0153"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-43"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "six-month-30lpa",
+  "title": "6-Month Roadmap to Crack 30+ LPA",
+  "totalDays": 180,
+  "weeks": 26,
+  "revisionEvery": 7,
+  "finalDay": 180,
+  "hoursPerDayNote": "About 4-5 hours a day: DSA 3 h, project 1-1.25 h, subject 0.5 h.",
+  "rules": [
+    "DSA every study day, in prerequisite order.",
+    "Every 7th day is DSA revision and backlog — no new problems.",
+    "Projects and core subjects may skip days on revision days.",
+    "Mock interviews start in month 5 and run on revision days.",
+    "Heavy topics get 2 problems; lighter topics get 3.",
+    "Day 180 is the final full mock and review."
+  ],
+  "months": [
+    {
+      "month": 1, "title": "Foundations & first contact with AI", "subtitle": "Days 1-30 · Weeks 1-4",
+      "theme": "Python, Git, APIs, FastAPI, LLM basics and the first 78 DSA problems; OS starts on Day 15.",
+      "dayStart": 1, "dayEnd": 30, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Beginner Problems 60 + Sorting 7 + Arrays 11 = 78 problems. Foundations D1-10, Project 1 starts D11. OS from D15."
+    },
+    {
+      "month": 2, "title": "RAG support assistant ships · OS & DBMS", "subtitle": "Days 31-60 · Weeks 5-8",
+      "theme": "Project 1 is evaluated, deployed and put in front of real users; OS finishes and DBMS & SQL runs.",
+      "dayStart": 31, "dayEnd": 60, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Arrays 21 + Hashing 5 + Binary Search 32 + Strings 7 + Recursion 10 = 75 problems (+ 2 theory lessons). Project 1 ships D60. OS finishes D42; DBMS & SQL starts D43."
+    },
+    {
+      "month": 3, "title": "CI/CD triage agent begins · Linked list, bits, greedy, CN", "subtitle": "Days 61-90 · Weeks 9-12",
+      "theme": "Project 2 starts from real failed GitHub Actions runs; linked lists, bits and greedy; Computer Networks runs.",
+      "dayStart": 61, "dayEnd": 90, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Recursion 11 + Linked List 43 + Bit Manipulation 13 + Greedy 9 = 76 problems (73 new + 3 revisits) + 7 theory lessons. Project 2 starts D61. DBMS & SQL finishes D69; Computer Networks starts D71."
+    },
+    {
+      "month": 4, "title": "CI/CD triage agent ships · Stack, trees, OOP, LLD", "subtitle": "Days 91-120 · Weeks 13-16",
+      "theme": "Project 2 completes with a human approval gate and measured evaluation; stacks, trees and OOP / LLD start.",
+      "dayStart": 91, "dayEnd": 120, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Greedy 5 + Sliding Window 13 + Stack/Queues 28 + Binary Trees 27 = 73 problems (all new) + 3 theory lessons. Project 2 ships D120. CN finishes D98; OOP runs D99-119; LLD starts D120."
+    },
+    {
+      "month": 5, "title": "Multi-agent PR reviewer begins · Graphs, heaps, LLD, HLD", "subtitle": "Days 121-150 · Weeks 17-21",
+      "theme": "Project 3 begins as a GitHub App; graphs, BST and heaps; LLD finishes, HLD starts; mock interviews begin.",
+      "dayStart": 121, "dayEnd": 150, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Binary Trees 5 + BST 14 + Heaps 19 + Graphs 39 = 77 problems (72 new + 5 revisits) + 4 theory lessons. Project 3 starts D121. LLD finishes D147, HLD starts D148. 4 mocks."
+    },
+    {
+      "month": 6, "title": "DP, Project 3 ships & final mock", "subtitle": "Days 151-180 · Weeks 22-26",
+      "theme": "Project 3 is evaluated, deployed and shipped; the full dynamic programming block, tries, advanced strings and number theory; HLD finishes on Day 165; 4 timed mocks and the final full mock on Day 180.",
+      "dayStart": 151, "dayEnd": 180, "hoursPerDay": "4.5 h", "available": true,
+      "summary": "Graphs 5 + DP 52 + Tries 6 + Advanced Strings 8 + Maths 3 = 74 problems (73 new + 1 revisit) + 3 theory lessons. Project 3 ships D174. HLD topics finish D165 (Days 166-175 are revision buffer). 4 timed mocks + final mock D180."
+    }
+  ],
+  "milestones": [
+    {
+      "day": 30,
+      "title": "Foundations built, 78 problems solved",
+      "description": "Python, Git, APIs, FastAPI and LLM basics are done. The Foundations track is finished, Project 1 ingestion is underway and Operating Systems has started."
+    },
+    {
+      "day": 60,
+      "title": "Support Assistant shipped",
+      "description": "Project 1 is deployed with a measured evaluation and feedback from 5+ real users. Operating Systems is finished and DBMS & SQL is underway — 75 more problems solved."
+    },
+    {
+      "day": 90,
+      "title": "CI/CD triage agent behind an approval gate",
+      "description": "Project 2 has turned real failed GitHub Actions runs into a labelled eval set and a LangGraph triage graph with a human approval gate. DBMS & SQL is finished, Computer Networks has started — 76 more problems solved."
+    },
+    {
+      "day": 120,
+      "title": "CI/CD Triage Agent shipped",
+      "description": "Project 2 runs on real repositories with a measured evaluation and maintainer feedback. OOP is complete, Low-Level Design has started — 73 more problems solved."
+    },
+    {
+      "day": 150,
+      "title": "Four mocks sat, PR Reviewer agents in dry-run",
+      "description": "Four timed mocks are done. Project 3 has a GitHub App, a frozen 50-item eval corpus and a supervisor graph with specialist agents. Low-Level Design is finished, High-Level Design has started — 77 more problems solved."
+    },
+    {
+      "day": 180,
+      "title": "PR Reviewer shipped, final mock done",
+      "description": "Project 3 ships with a measured evaluation and High-Level Design finishes. 74 final problems solved, and the Day 180 full mock wraps up the plan."
+    }
+  ]
+}

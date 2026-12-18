@@ -1,0 +1,1150 @@
+{
+ "month": 4,
+ "title": "CI/CD triage agent ships · Stack, trees, OOP, LLD",
+ "subtitle": "Days 91-120 · Weeks 13-16",
+ "theme": "Project 2 completes with a human approval gate and measured evaluation; stacks, trees and OOP / LLD start.",
+ "dayStart": 91,
+ "dayEnd": 120,
+ "goals": [
+  "Make Project 2 reliable: retries, rate limits, caching, cost tracking, observability and restart-safe idempotent actions.",
+  "Measure Project 2 against the labelled eval set: accuracy, retrieval, usefulness, latency and cost, with ablations and a baseline.",
+  "Triage real failed runs in public repositories, collect maintainer feedback and ship the case study, README and resume bullet.",
+  "Solve the Sliding Window, Stacks & Queues and Binary Trees block: 73 problems plus 3 theory lessons — and finish Greedy.",
+  "Finish Computer Networks, complete Object-Oriented Programming and start Low-Level Design."
+ ],
+ "days": [
+  {
+   "day": 91,
+   "week": 13,
+   "month": 4,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 85-90 · re-solve starred problems · clear backlog before Day 92",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0212",
+     "dsa-0213",
+     "dsa-0214",
+     "dsa-0215",
+     "dsa-0216",
+     "dsa-0217",
+     "dsa-0218",
+     "dsa-0220",
+     "dsa-0221",
+     "dsa-0222",
+     "dsa-0223",
+     "dsa-0224",
+     "dsa-0225",
+     "dsa-0226",
+     "dsa-0227",
+     "dsa-0228",
+     "dsa-0229"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 85-90 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 92,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Scheduling & intervals → Greedy — hard",
+   "focus": "Merge Intervals · Minimum number of platforms required for a railway · Valid Parenthesis Checker",
+   "dsa": {
+    "problemIds": [
+     "dsa-0230",
+     "dsa-0231",
+     "dsa-0232"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-27"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 93,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Greedy — hard",
+   "focus": "Candy · Jump Game II",
+   "dsa": {
+    "problemIds": [
+     "dsa-0233",
+     "dsa-0234"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-033"
+    ],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-28"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 94,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Fixed-size window → Variable-size windows",
+   "focus": "Maximum Points You Can Obtain from Cards · Longest Substring Without Repeating Characters · Max Consecutive Ones III",
+   "dsa": {
+    "problemIds": [
+     "dsa-0235",
+     "dsa-0236",
+     "dsa-0237"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-29"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 95,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Variable-size windows",
+   "focus": "Fruit Into Baskets · Longest Substring With At Most K Distinct Characters · Longest Repeating Character Replacement",
+   "dsa": {
+    "problemIds": [
+     "dsa-0238",
+     "dsa-0239",
+     "dsa-0240"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-30"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 96,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Variable-size windows",
+   "focus": "Minimum Window Substring · Minimum Window Subsequence",
+   "dsa": {
+    "problemIds": [
+     "dsa-0241",
+     "dsa-0242"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-31"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 97,
+   "week": 14,
+   "month": 4,
+   "kind": "study",
+   "title": "Counting windows",
+   "focus": "Number of Substrings Containing All Three Characters · Binary Subarrays With Sum · Count number of Nice subarrays",
+   "dsa": {
+    "problemIds": [
+     "dsa-0243",
+     "dsa-0244",
+     "dsa-0245"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-32"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 98,
+   "week": 14,
+   "month": 4,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 92-97 · re-solve starred problems · clear backlog before Day 99",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0230",
+     "dsa-0231",
+     "dsa-0232",
+     "dsa-0233",
+     "dsa-0234",
+     "dsa-0235",
+     "dsa-0236",
+     "dsa-0237",
+     "dsa-0238",
+     "dsa-0239",
+     "dsa-0240",
+     "dsa-0241",
+     "dsa-0242",
+     "dsa-0243",
+     "dsa-0244",
+     "dsa-0245"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 92-97 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 99,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Counting windows → Implementing stacks & queues",
+   "focus": "Subarrays with K Different Integers · Implement Stack using Arrays · Implement Queue using Arrays",
+   "dsa": {
+    "problemIds": [
+     "dsa-0246",
+     "dsa-0247",
+     "dsa-0248"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-034"
+    ],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-33"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 100,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Implementing stacks & queues",
+   "focus": "Implement Stack using Queue · Implement Queue using Stack · Implement stack using Linkedlist",
+   "dsa": {
+    "problemIds": [
+     "dsa-0249",
+     "dsa-0250",
+     "dsa-0251"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-34"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 101,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Implementing stacks & queues → Expression conversions",
+   "focus": "Implement queue using Linkedlist · Balanced Paranthesis · Infix to Postfix Conversion",
+   "dsa": {
+    "problemIds": [
+     "dsa-0252",
+     "dsa-0253",
+     "dsa-0254"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-35"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 102,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Expression conversions",
+   "focus": "Infix to Prefix Conversion · Prefix to Infix Conversion · Prefix to Postfix Conversion",
+   "dsa": {
+    "problemIds": [
+     "dsa-0255",
+     "dsa-0256",
+     "dsa-0257"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-36"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 103,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Expression conversions → Monotonic stacks",
+   "focus": "Postfix to Infix Conversion · Postfix to Prefix Conversion · Next Greater Element",
+   "dsa": {
+    "problemIds": [
+     "dsa-0258",
+     "dsa-0259",
+     "dsa-0260"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-37"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 104,
+   "week": 15,
+   "month": 4,
+   "kind": "study",
+   "title": "Monotonic stacks",
+   "focus": "Next Greater Element - 2 · Asteroid Collision · Sum of Subarray Minimums",
+   "dsa": {
+    "problemIds": [
+     "dsa-0261",
+     "dsa-0262",
+     "dsa-0263"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-38"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 105,
+   "week": 15,
+   "month": 4,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 99-104 · re-solve starred problems · clear backlog before Day 106",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0246",
+     "dsa-0247",
+     "dsa-0248",
+     "dsa-0249",
+     "dsa-0250",
+     "dsa-0251",
+     "dsa-0252",
+     "dsa-0253",
+     "dsa-0254",
+     "dsa-0255",
+     "dsa-0256",
+     "dsa-0257",
+     "dsa-0258",
+     "dsa-0259",
+     "dsa-0260",
+     "dsa-0261",
+     "dsa-0262",
+     "dsa-0263"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 99-104 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 106,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Monotonic stacks",
+   "focus": "Sum of Subarray Ranges · Remove K Digits · Next Smaller Element",
+   "dsa": {
+    "problemIds": [
+     "dsa-0264",
+     "dsa-0265",
+     "dsa-0266"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-39"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 107,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Stack & queue patterns",
+   "focus": "Implement Min Stack · Sliding Window Maximum · Trapping Rainwater",
+   "dsa": {
+    "problemIds": [
+     "dsa-0267",
+     "dsa-0268",
+     "dsa-0269"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-40"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 108,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Stack & queue patterns",
+   "focus": "Largest rectangle in a histogram · Maximum Rectangles · Stock span problem",
+   "dsa": {
+    "problemIds": [
+     "dsa-0270",
+     "dsa-0271",
+     "dsa-0272"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-41"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 109,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Stack & queue patterns",
+   "focus": "Celebrity Problem · LRU Cache · LFU Cache",
+   "dsa": {
+    "problemIds": [
+     "dsa-0273",
+     "dsa-0274",
+     "dsa-0275"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-42"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 110,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Stack & queue patterns → Traversals",
+   "focus": "Number of Greater Elements to the Right · Inorder Traversal · Preorder Traversal",
+   "dsa": {
+    "problemIds": [
+     "dsa-0276",
+     "dsa-0277",
+     "dsa-0278"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-035"
+    ],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-43"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 111,
+   "week": 16,
+   "month": 4,
+   "kind": "study",
+   "title": "Traversals",
+   "focus": "Postorder Traversal · Level Order Traversal · Pre, Post, Inorder in one traversal",
+   "dsa": {
+    "problemIds": [
+     "dsa-0279",
+     "dsa-0280",
+     "dsa-0281"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-44"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 112,
+   "week": 16,
+   "month": 4,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 106-111 · re-solve starred problems · clear backlog before Day 113",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0264",
+     "dsa-0265",
+     "dsa-0266",
+     "dsa-0267",
+     "dsa-0268",
+     "dsa-0269",
+     "dsa-0270",
+     "dsa-0271",
+     "dsa-0272",
+     "dsa-0273",
+     "dsa-0274",
+     "dsa-0275",
+     "dsa-0276",
+     "dsa-0277",
+     "dsa-0278",
+     "dsa-0279",
+     "dsa-0280",
+     "dsa-0281"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 106-111 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 113,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — medium",
+   "focus": "Maximum Depth in BT · Check if two trees are identical or not · Check for balanced binary tree",
+   "dsa": {
+    "problemIds": [
+     "dsa-0282",
+     "dsa-0283",
+     "dsa-0284"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-45"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 114,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — medium",
+   "focus": "Diameter of Binary Tree · Maximum path sum · Check for symmetrical BTs",
+   "dsa": {
+    "problemIds": [
+     "dsa-0285",
+     "dsa-0286",
+     "dsa-0287"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-46"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 115,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — medium → Tree patterns — hard",
+   "focus": "Children Sum Property in Binary Tree · Zig Zag or Spiral Traversal · Boundary Traversal",
+   "dsa": {
+    "problemIds": [
+     "dsa-0288",
+     "dsa-0289",
+     "dsa-0290"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-47"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 116,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — hard",
+   "focus": "Vertical Order Traversal · Top View of BT · Bottom view of BT",
+   "dsa": {
+    "problemIds": [
+     "dsa-0291",
+     "dsa-0292",
+     "dsa-0293"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-48"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 117,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — hard",
+   "focus": "Right/Left View of BT · Print root to leaf path in BT · Lowest Common Ancestor in BT",
+   "dsa": {
+    "problemIds": [
+     "dsa-0294",
+     "dsa-0295",
+     "dsa-0296"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-49"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 118,
+   "week": 17,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — hard",
+   "focus": "Maximum Width of BT · Print all nodes at a distance of K in BT · Minimum time taken to burn the BT from a given Node",
+   "dsa": {
+    "problemIds": [
+     "dsa-0297",
+     "dsa-0298",
+     "dsa-0299"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-50"
+    ]
+   },
+   "subject": {
+    "subjectId": "oop",
+    "topicIds": [
+     "oop-13"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 119,
+   "week": 17,
+   "month": 4,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 113-118 · re-solve starred problems · clear backlog before Day 120",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0282",
+     "dsa-0283",
+     "dsa-0284",
+     "dsa-0285",
+     "dsa-0286",
+     "dsa-0287",
+     "dsa-0288",
+     "dsa-0289",
+     "dsa-0290",
+     "dsa-0291",
+     "dsa-0292",
+     "dsa-0293",
+     "dsa-0294",
+     "dsa-0295",
+     "dsa-0296",
+     "dsa-0297",
+     "dsa-0298",
+     "dsa-0299"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 113-118 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 120,
+   "week": 18,
+   "month": 4,
+   "kind": "study",
+   "title": "Tree patterns — hard → Building trees",
+   "focus": "Count total nodes in a complete BT · Flatten Binary Tree to Linked List · Requirements needed to construct a unique BT",
+   "dsa": {
+    "problemIds": [
+     "dsa-0300",
+     "dsa-0301",
+     "dsa-0302"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-51"
+    ]
+   },
+   "subject": {
+    "subjectId": "lld",
+    "topicIds": [
+     "lld-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  }
+ ]
+}

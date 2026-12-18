@@ -1,0 +1,1102 @@
+{
+ "month": 1,
+ "title": "Foundations & first contact with AI",
+ "subtitle": "Days 1-30 · Weeks 1-4",
+ "theme": "Python, Git, APIs, FastAPI, LLM basics and the first 78 DSA problems; OS starts on Day 15.",
+ "dayStart": 1,
+ "dayEnd": 30,
+ "goals": [
+  "Get comfortable writing and running Python, using Git, and calling APIs.",
+  "Understand what an LLM is, how embeddings work, and how RAG fits together.",
+  "Solve all 78 Month 1 DSA problems — pattern printing, basic maths, basic arrays/strings/recursion, sorting and first array patterns.",
+  "Start Project 1: choose the product, pull its docs and GitHub issues, and get the first clean chunks stored.",
+  "Finish OS topics on processes, threads, scheduling, synchronization and deadlocks."
+ ],
+ "days": [
+  {
+   "day": 1,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 1 · Pattern 2 · Pattern 3",
+   "dsa": {
+    "problemIds": [
+     "dsa-0001",
+     "dsa-0002",
+     "dsa-0003"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-001",
+     "theory-002"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-01"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 2,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 4 · Pattern 5 · Pattern 6",
+   "dsa": {
+    "problemIds": [
+     "dsa-0004",
+     "dsa-0005",
+     "dsa-0006"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-003",
+     "theory-004"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-02"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 3,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 7 · Pattern 8 · Pattern 9",
+   "dsa": {
+    "problemIds": [
+     "dsa-0007",
+     "dsa-0008",
+     "dsa-0009"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-005",
+     "theory-006"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-03"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 4,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 10 · Pattern 11 · Pattern 12",
+   "dsa": {
+    "problemIds": [
+     "dsa-0010",
+     "dsa-0011",
+     "dsa-0012"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-007",
+     "theory-008"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-04"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 5,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 13 · Pattern 14 · Pattern 15",
+   "dsa": {
+    "problemIds": [
+     "dsa-0013",
+     "dsa-0014",
+     "dsa-0015"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-009",
+     "theory-010"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-05"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 6,
+   "week": 1,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 16 · Pattern 17 · Pattern 18",
+   "dsa": {
+    "problemIds": [
+     "dsa-0016",
+     "dsa-0017",
+     "dsa-0018"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-011",
+     "theory-012"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-06"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 7,
+   "week": 1,
+   "month": 1,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 1-6 · re-solve starred problems · clear backlog before Day 8",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0001",
+     "dsa-0002",
+     "dsa-0003",
+     "dsa-0004",
+     "dsa-0005",
+     "dsa-0006",
+     "dsa-0007",
+     "dsa-0008",
+     "dsa-0009",
+     "dsa-0010",
+     "dsa-0011",
+     "dsa-0012",
+     "dsa-0013",
+     "dsa-0014",
+     "dsa-0015",
+     "dsa-0016",
+     "dsa-0017",
+     "dsa-0018"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 1-6 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 8,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing",
+   "focus": "Pattern 19 · Pattern 20 · Pattern 21",
+   "dsa": {
+    "problemIds": [
+     "dsa-0019",
+     "dsa-0020",
+     "dsa-0021"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-07"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 9,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Pattern printing → Basic number problems",
+   "focus": "Pattern 22 · Count all Digits of a Number · Count number of odd digits in a number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0022",
+     "dsa-0023",
+     "dsa-0024"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-013",
+     "theory-014"
+    ],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-08"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 10,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Basic number problems",
+   "focus": "Reverse a number · Palindrome Number · Return the Largest Digit in a Number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0025",
+     "dsa-0026",
+     "dsa-0027"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-015",
+     "theory-016"
+    ],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "foundations",
+    "taskIds": [
+     "f-09"
+    ]
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.75,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 11,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Basic number problems",
+   "focus": "Factorial of a given number · Check if the Number is Armstrong · Check for Perfect Number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0028",
+     "dsa-0029",
+     "dsa-0030"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-017",
+     "theory-018"
+    ],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-01"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 12,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Basic number problems",
+   "focus": "Check for Prime Number · Count of Prime Numbers till N · GCD of Two Numbers",
+   "dsa": {
+    "problemIds": [
+     "dsa-0031",
+     "dsa-0032",
+     "dsa-0033"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-019",
+     "theory-020"
+    ],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 13,
+   "week": 2,
+   "month": 1,
+   "kind": "study",
+   "title": "Basic number problems → Array basics",
+   "focus": "LCM of two numbers · Divisors of a Number · Sum of Array Elements",
+   "dsa": {
+    "problemIds": [
+     "dsa-0034",
+     "dsa-0035",
+     "dsa-0036"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-021"
+    ],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1.5,
+    "subject": 0,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 14,
+   "week": 2,
+   "month": 1,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 8-13 · re-solve starred problems · clear backlog before Day 15",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0019",
+     "dsa-0020",
+     "dsa-0021",
+     "dsa-0022",
+     "dsa-0023",
+     "dsa-0024",
+     "dsa-0025",
+     "dsa-0026",
+     "dsa-0027",
+     "dsa-0028",
+     "dsa-0029",
+     "dsa-0030",
+     "dsa-0031",
+     "dsa-0032",
+     "dsa-0033",
+     "dsa-0034",
+     "dsa-0035",
+     "dsa-0036"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 8-13 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 15,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "Array basics",
+   "focus": "Count of odd numbers in Array · Check if the Array is Sorted I · Reverse an array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0037",
+     "dsa-0038",
+     "dsa-0039"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-04"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 16,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "Hashing basics",
+   "focus": "Highest Occurring Element in an Array · Second Highest Occurring Element · Sum of Highest and Lowest Frequency",
+   "dsa": {
+    "problemIds": [
+     "dsa-0040",
+     "dsa-0041",
+     "dsa-0042"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-05"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 17,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "String basics",
+   "focus": "Reverse a String II · Palindrome Check · Largest Odd Number in a String",
+   "dsa": {
+    "problemIds": [
+     "dsa-0043",
+     "dsa-0044",
+     "dsa-0045"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-06"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 18,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "String basics",
+   "focus": "Longest Common Prefix · Isomorphic Strings · Rotate String",
+   "dsa": {
+    "problemIds": [
+     "dsa-0046",
+     "dsa-0047",
+     "dsa-0048"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-07"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 19,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "String basics → Recursion basics",
+   "focus": "Valid Anagram · Sort Characters by Frequency · Sum of First N Numbers",
+   "dsa": {
+    "problemIds": [
+     "dsa-0049",
+     "dsa-0050",
+     "dsa-0051"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-022",
+     "theory-023"
+    ],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-08"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 20,
+   "week": 3,
+   "month": 1,
+   "kind": "study",
+   "title": "Recursion basics",
+   "focus": "Factorial of a Given Number · Sum of Array Elements II · Reverse a String I",
+   "dsa": {
+    "problemIds": [
+     "dsa-0052",
+     "dsa-0053"
+    ],
+    "revisitIds": [
+     "dsa-0054"
+    ],
+    "theoryIds": [],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-09"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 21,
+   "week": 3,
+   "month": 1,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 15-20 · re-solve starred problems · clear backlog before Day 22",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0037",
+     "dsa-0038",
+     "dsa-0039",
+     "dsa-0040",
+     "dsa-0041",
+     "dsa-0042",
+     "dsa-0043",
+     "dsa-0044",
+     "dsa-0045",
+     "dsa-0046",
+     "dsa-0047",
+     "dsa-0048",
+     "dsa-0049",
+     "dsa-0050",
+     "dsa-0051",
+     "dsa-0052",
+     "dsa-0053"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 15-20 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 22,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Recursion basics",
+   "focus": "Check if String is Palindrome or Not · Check if a Number is Prime or Not · Reverse an array 2",
+   "dsa": {
+    "problemIds": [
+     "dsa-0056",
+     "dsa-0057"
+    ],
+    "revisitIds": [
+     "dsa-0055"
+    ],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-10"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 23,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Recursion basics",
+   "focus": "Check if the Array is Sorted II · Sum of Digits in a Given Number · Fibonacci Number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0058",
+     "dsa-0059",
+     "dsa-0060"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-11"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 24,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Sorting algorithms",
+   "focus": "Selection Sort · Bubble Sort · Insertion Sorting",
+   "dsa": {
+    "problemIds": [
+     "dsa-0061",
+     "dsa-0062",
+     "dsa-0063"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-12"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 25,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Sorting algorithms",
+   "focus": "Merge Sorting · Quick Sorting · Recursive Bubble Sort",
+   "dsa": {
+    "problemIds": [
+     "dsa-0064",
+     "dsa-0065",
+     "dsa-0066"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-25b"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 26,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Sorting algorithms → Array basics & in-place moves",
+   "focus": "Recursive Insertion Sort · Linear Search · Largest Element",
+   "dsa": {
+    "problemIds": [
+     "dsa-0067",
+     "dsa-0068",
+     "dsa-0069"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-14"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 27,
+   "week": 4,
+   "month": 1,
+   "kind": "study",
+   "title": "Array basics & in-place moves",
+   "focus": "Second Largest Element · Maximum Consecutive Ones · Left Rotate Array by One",
+   "dsa": {
+    "problemIds": [
+     "dsa-0070",
+     "dsa-0071",
+     "dsa-0072"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-15"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 28,
+   "week": 4,
+   "month": 1,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 22-27 · re-solve starred problems · clear backlog before Day 29",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0056",
+     "dsa-0057",
+     "dsa-0058",
+     "dsa-0059",
+     "dsa-0060",
+     "dsa-0061",
+     "dsa-0062",
+     "dsa-0063",
+     "dsa-0064",
+     "dsa-0065",
+     "dsa-0066",
+     "dsa-0067",
+     "dsa-0068",
+     "dsa-0069",
+     "dsa-0070",
+     "dsa-0071",
+     "dsa-0072"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 22-27 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 29,
+   "week": 5,
+   "month": 1,
+   "kind": "study",
+   "title": "Array basics & in-place moves → Array logic building",
+   "focus": "Left Rotate Array by K Places · Move Zeros to End · Remove duplicates from sorted array",
+   "dsa": {
+    "problemIds": [
+     "dsa-0074",
+     "dsa-0075"
+    ],
+    "revisitIds": [
+     "dsa-0073"
+    ],
+    "theoryIds": [],
+    "weight": 2.6
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-16"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 30,
+   "week": 5,
+   "month": 1,
+   "kind": "study",
+   "title": "Array logic building",
+   "focus": "Find missing number · Union of two sorted arrays · Intersection of two sorted arrays",
+   "dsa": {
+    "problemIds": [
+     "dsa-0076",
+     "dsa-0077",
+     "dsa-0078"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "support-assistant",
+    "taskIds": [
+     "p1-17"
+    ]
+   },
+   "subject": {
+    "subjectId": "os",
+    "topicIds": [
+     "os-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,1147 @@
+{
+ "month": 3,
+ "title": "CI/CD triage agent begins · Linked list, bits, greedy, CN",
+ "subtitle": "Days 61-90 · Weeks 9-12",
+ "theme": "Project 2 starts from real failed GitHub Actions runs; linked lists, bits and greedy; Computer Networks runs.",
+ "dayStart": 61,
+ "dayEnd": 90,
+ "goals": [
+  "Start Project 2: pull real failed GitHub Actions runs, label an eval set and beat a non-LLM rule baseline.",
+  "Build a LangGraph triage graph that classifies failures and drafts a fix — behind a checkpointed human approval gate.",
+  "Solve the recursion, linked list, bit manipulation and greedy block: 76 problems (73 new + 3 revisits) plus 7 theory lessons.",
+  "Finish DBMS & SQL: joins, aggregation, subqueries, CTEs, window functions and the 20 must-know query patterns.",
+  "Learn Computer Networks from OSI and subnetting to TCP, DNS, HTTP/TLS and sockets."
+ ],
+ "days": [
+  {
+   "day": 61,
+   "week": 9,
+   "month": 3,
+   "kind": "study",
+   "title": "Recursion patterns — medium",
+   "focus": "Subsets I · Subsets II · Combination Sum III",
+   "dsa": {
+    "problemIds": [
+     "dsa-0155",
+     "dsa-0156"
+    ],
+    "revisitIds": [
+     "dsa-0154"
+    ],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-01"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 62,
+   "week": 9,
+   "month": 3,
+   "kind": "study",
+   "title": "Recursion — hard → Backtracking — hard",
+   "focus": "Letter Combinations of a Phone Number · Palindrome partitioning",
+   "dsa": {
+    "problemIds": [
+     "dsa-0157",
+     "dsa-0158"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-02"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 63,
+   "week": 9,
+   "month": 3,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 57-62 · re-solve starred problems · clear backlog before Day 64",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0142",
+     "dsa-0143",
+     "dsa-0144",
+     "dsa-0145",
+     "dsa-0146",
+     "dsa-0147",
+     "dsa-0148",
+     "dsa-0149",
+     "dsa-0150",
+     "dsa-0151",
+     "dsa-0152",
+     "dsa-0153",
+     "dsa-0155",
+     "dsa-0156",
+     "dsa-0157",
+     "dsa-0158"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 57-62 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 64,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Backtracking — hard",
+   "focus": "Word Search · N Queen",
+   "dsa": {
+    "problemIds": [
+     "dsa-0159",
+     "dsa-0160"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-03"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 65,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Backtracking — hard",
+   "focus": "Rat in a Maze · M Coloring Problem · Sudoku Solver",
+   "dsa": {
+    "problemIds": [
+     "dsa-0161",
+     "dsa-0162",
+     "dsa-0163"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 4.2
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-04"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-10"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 66,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Backtracking — hard → Singly linked list",
+   "focus": "Expression Add Operators · Traversal in Linked List · Deletion of the head of LL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0164",
+     "dsa-0165",
+     "dsa-0166"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-026",
+     "theory-027"
+    ],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-05"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 67,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Singly linked list",
+   "focus": "Deletion of the tail of Linked List · Deletion of the Kth element of Linked List · Delete the element with value X",
+   "dsa": {
+    "problemIds": [
+     "dsa-0167",
+     "dsa-0168",
+     "dsa-0169"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-028"
+    ],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-06"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-11"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 68,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Singly linked list",
+   "focus": "Insertion at the head of Linked List · Insertion at the tail of Linked List · Insertion at the Kth position of Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0170",
+     "dsa-0171",
+     "dsa-0172"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-07"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 69,
+   "week": 10,
+   "month": 3,
+   "kind": "study",
+   "title": "Singly linked list",
+   "focus": "Insertion before the value X in Linked List · Find the length of the Linked List · Search in Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0173",
+     "dsa-0174",
+     "dsa-0175"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-029",
+     "theory-030"
+    ],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-08"
+    ]
+   },
+   "subject": {
+    "subjectId": "dbms",
+    "topicIds": [
+     "dbms-12"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 70,
+   "week": 10,
+   "month": 3,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 64-69 · re-solve starred problems · clear backlog before Day 71",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0159",
+     "dsa-0160",
+     "dsa-0161",
+     "dsa-0162",
+     "dsa-0163",
+     "dsa-0164",
+     "dsa-0165",
+     "dsa-0166",
+     "dsa-0167",
+     "dsa-0168",
+     "dsa-0169",
+     "dsa-0170",
+     "dsa-0171",
+     "dsa-0172",
+     "dsa-0173",
+     "dsa-0174",
+     "dsa-0175"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 64-69 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 71,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "Doubly linked list",
+   "focus": "Convert Array to Doubly Linked List · Delete Tail of Doubly Linked List · Delete Kth Element of Doubly Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0176",
+     "dsa-0177",
+     "dsa-0178"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-031"
+    ],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-09"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-01"
+    ],
+    "oneShotDay": true
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 72,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "Doubly linked list",
+   "focus": "Removing given node in Doubly Linked List · Insert node before head in Doubly Linked List · Insert node before tail in Doubly Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0179",
+     "dsa-0180",
+     "dsa-0181"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-10"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-01"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 73,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "Doubly linked list",
+   "focus": "Insert node before (kth node) in Doubly Linked List · Insert before given node in Doubly Linked List · Delete head of Doubly Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0182",
+     "dsa-0183",
+     "dsa-0184"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-11"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 74,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "Doubly linked list → List logic building",
+   "focus": "Reverse a Doubly Linked List · Add two numbers in Linked List · Segregate odd and even nodes in Linked List",
+   "dsa": {
+    "problemIds": [
+     "dsa-0185",
+     "dsa-0186",
+     "dsa-0187"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-12"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-02"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 75,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "List logic building",
+   "focus": "Sort a Linked List of 0's 1's and 2's · Remove Nth node from the back of the LL · Reverse a LL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0188",
+     "dsa-0189"
+    ],
+    "revisitIds": [
+     "dsa-0190"
+    ],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-13"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 76,
+   "week": 11,
+   "month": 3,
+   "kind": "study",
+   "title": "List patterns — medium",
+   "focus": "Add one to a number represented by LL · Find Middle of Linked List · Delete the middle node in LL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0191",
+     "dsa-0192",
+     "dsa-0193"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-14"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-03"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 77,
+   "week": 11,
+   "month": 3,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 71-76 · re-solve starred problems · clear backlog before Day 78",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0176",
+     "dsa-0177",
+     "dsa-0178",
+     "dsa-0179",
+     "dsa-0180",
+     "dsa-0181",
+     "dsa-0182",
+     "dsa-0183",
+     "dsa-0184",
+     "dsa-0185",
+     "dsa-0186",
+     "dsa-0187",
+     "dsa-0188",
+     "dsa-0189",
+     "dsa-0191",
+     "dsa-0192",
+     "dsa-0193"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 71-76 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 78,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "List patterns — medium",
+   "focus": "Check if LL is palindrome or not · Find the intersection point of Y LL · Detect a loop in LL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0194",
+     "dsa-0195",
+     "dsa-0196"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-15"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 79,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "List patterns — medium → List patterns — hard",
+   "focus": "Find the starting point in LL · Length of loop in LL · Reverse LL in group of given size K",
+   "dsa": {
+    "problemIds": [
+     "dsa-0197",
+     "dsa-0198",
+     "dsa-0199"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-16"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-04"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 80,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "List patterns — hard",
+   "focus": "Rotate a LL · Merge two Sorted Lists · Flattening of LL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0200",
+     "dsa-0201",
+     "dsa-0202"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-17"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 81,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "List patterns — hard → Doubly linked list patterns",
+   "focus": "Sort LL · Clone a LL with random and next pointer · Delete all occurrences of a key in DLL",
+   "dsa": {
+    "problemIds": [
+     "dsa-0203",
+     "dsa-0204",
+     "dsa-0205"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-18"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-05"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 82,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "Doubly linked list patterns → Bit fundamentals",
+   "focus": "Remove duplicates from sorted DLL · Find Pairs with Given Sum in Doubly Linked List · Check if the i-th bit is Set or Not",
+   "dsa": {
+    "problemIds": [
+     "dsa-0206",
+     "dsa-0207",
+     "dsa-0208"
+    ],
+    "revisitIds": [],
+    "theoryIds": [
+     "theory-032"
+    ],
+    "weight": 2.8
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-19"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 83,
+   "week": 12,
+   "month": 3,
+   "kind": "study",
+   "title": "Bit fundamentals",
+   "focus": "Check if a Number is Odd or Not · Check if a Number is Power of 2 or Not · Count the Number of Set Bits",
+   "dsa": {
+    "problemIds": [
+     "dsa-0209",
+     "dsa-0210",
+     "dsa-0211"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-20"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-06"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 84,
+   "week": 12,
+   "month": 3,
+   "kind": "revision",
+   "title": "Revision & backlog",
+   "focus": "Revise Days 78-83 · re-solve starred problems · clear backlog before Day 85",
+   "dsa": {
+    "problemIds": [],
+    "revisitIds": [],
+    "theoryIds": [],
+    "revisionProblemIds": [
+     "dsa-0194",
+     "dsa-0195",
+     "dsa-0196",
+     "dsa-0197",
+     "dsa-0198",
+     "dsa-0199",
+     "dsa-0200",
+     "dsa-0201",
+     "dsa-0202",
+     "dsa-0203",
+     "dsa-0204",
+     "dsa-0205",
+     "dsa-0206",
+     "dsa-0207",
+     "dsa-0208",
+     "dsa-0209",
+     "dsa-0210",
+     "dsa-0211"
+    ],
+    "revisionRule": "Re-solve every starred problem from Days 78-83 without notes, re-explain the rest aloud, then clear any backlog.",
+    "weight": 0
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [],
+    "buffer": true
+   },
+   "hours": {
+    "dsa": 2.75,
+    "project": 1.25,
+    "subject": 0,
+    "total": 4
+   }
+  },
+  {
+   "day": 85,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Bit fundamentals → Bit patterns",
+   "focus": "Set the Rightmost Unset Bit · Swap Two Numbers · Minimum Bit Flips to Convert Number",
+   "dsa": {
+    "problemIds": [
+     "dsa-0212",
+     "dsa-0213",
+     "dsa-0214"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 2.4
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-21"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 86,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Bit patterns",
+   "focus": "Single Number - I · Single Number - II · Single Number - III",
+   "dsa": {
+    "problemIds": [
+     "dsa-0215",
+     "dsa-0216",
+     "dsa-0217"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3.2
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-22"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-07"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 87,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Bit patterns",
+   "focus": "Divide two numbers without multiplication and division · Power Set Bit Manipulation · XOR of numbers in a given range",
+   "dsa": {
+    "problemIds": [
+     "dsa-0218",
+     "dsa-0220"
+    ],
+    "revisitIds": [
+     "dsa-0219"
+    ],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-23"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 88,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Greedy warm-up",
+   "focus": "Assign Cookies · Lemonade Change · Fractional Knapsack",
+   "dsa": {
+    "problemIds": [
+     "dsa-0221",
+     "dsa-0222",
+     "dsa-0223"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-24"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-08"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 89,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Greedy warm-up → Scheduling & intervals",
+   "focus": "Jump Game - I · Shortest Job First · Job sequencing Problem",
+   "dsa": {
+    "problemIds": [
+     "dsa-0224",
+     "dsa-0225",
+     "dsa-0226"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-25"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  },
+  {
+   "day": 90,
+   "week": 13,
+   "month": 3,
+   "kind": "study",
+   "title": "Scheduling & intervals",
+   "focus": "N meetings in one room · Non-overlapping Intervals · Insert Interval",
+   "dsa": {
+    "problemIds": [
+     "dsa-0227",
+     "dsa-0228",
+     "dsa-0229"
+    ],
+    "revisitIds": [],
+    "theoryIds": [],
+    "weight": 3
+   },
+   "project": {
+    "projectId": "ci-triage",
+    "taskIds": [
+     "p2-26"
+    ]
+   },
+   "subject": {
+    "subjectId": "cn",
+    "topicIds": [
+     "cn-09"
+    ]
+   },
+   "hours": {
+    "dsa": 3,
+    "project": 1,
+    "subject": 0.5,
+    "total": 4.5
+   }
+  }
+ ]
+}
